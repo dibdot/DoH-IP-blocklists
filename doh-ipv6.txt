@@ -6,7 +6,7 @@
 2001:19f0:5:3bd7:5400:4ff:fe05:da83     # kronos.plan9-dns.com
 2001:19f0:5:6d5c:5400:2ff:feed:db51     # adguard1.jsanagustin.net
 2001:19f0:5c00:1819:ae1f:6bff:fef5:ff3a # dns.nextdns.io
-2001:19f0:6001:3f43:3eec:efff:feb9:8704 # dns.nextdns.io
+2001:19f0:6001:3f43:3eec:efff:feb9:8704 # chromium.dns.nextdns.io, dns.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2001:19f0:6401:b0b:5400:5ff:feb5:b25d   # dns.nextdns.io
 2001:19f0:7001:5e19:5400:2ff:fec8:7b5a  # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2001:19f0:7002:cf2:5400:4ff:fe4a:f0f0   # dns.fullaccesstointernet.jp.eu.org
@@ -133,7 +133,7 @@
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:26e8::10                  # dns.surobe.com
 2003:180:2:7000:0:4:0:53                # dns.telekom.de
-2003:180:2:8100:0:4:0:53                # dns.telekom.de
+2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2003:a:36f:4f00::1                      # dns.faked.org
@@ -243,9 +243,9 @@
 2600:1f18:4ae:c605:dd5d:b838:5816:d7fb  # dns.flightspace.net, dns.scapetical.com
 2600:1f18:4ae:c606:78d4:4260:db4e:aeee  # dns.flightspace.net, dns.scapetical.com
 2600:1f18:6296:8903::beef               # doth.huque.com
-2600:1f28:14:800:3ade:2937:f8d:7660     # dns.api.globus.org
+2600:1f28:14:800:1b5c:48a8:55b7:9d55    # dns.api.globus.org
 2600:1f28:14:801:c65c:cf89:d236:c02b    # dns.api.globus.org
-2600:1f28:14:802:3e98:5461:48bf:3b6d    # dns.api.globus.org
+2600:1f28:14:802:f7e8:f9f:8e04:4dcf     # dns.api.globus.org
 2600:1f28:60:800:4fc0:e4a1:31e1:6ad8    # dns.api.preview.globus.org
 2600:1f28:60:800:784c:cbeb:738e:3c8c    # dns.api.test.globuscs.info
 2600:1f28:60:800:8536:3aa:f1db:d5f1     # dns.api.sandbox.globuscs.info
@@ -258,7 +258,7 @@
 2600:1f28:60:801:ba19:ea25:9282:b05f    # dns.api.integration.globuscs.info
 2600:1f28:60:802:1274:5d3a:72a7:4225    # dns.api.test.globuscs.info
 2600:1f28:60:802:482a:e295:8e47:22c6    # dns.api.integration.globuscs.info
-2600:1f28:60:802:70cc:2ede:45a9:8a3c    # dns.api.preview.globus.org
+2600:1f28:60:802:59df:319c:5a7e:f4a8    # dns.api.preview.globus.org
 2600:1f28:60:802:a916:a320:79d1:40dd    # dns.api.sandbox.globuscs.info
 2600:1f28:60:802:cf43:a1ed:9efc:47f6    # dns.api.staging.globuscs.info
 2600:3c00::f03c:93ff:feca:d2be          # us1.blissdns.net
@@ -279,14 +279,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:2776:1a00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2776:2800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:2000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:2a00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:3800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:5000:f:5c7a:55c0:93a1    # eth.link
 2600:9000:2776:5200:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2776:6400:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2776:6800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2776:7400:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2776:9200:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2776:d600:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:b800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:c400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2776:f800:f:5c7a:55c0:93a1    # eth.link
 2602:2b7:d01:c295::b:18                 # mci01.dnscry.pt
 2602:f3ff:83::64                        # dns64.dns.yunzheng.space
 2602:f3ff:83::83                        # dns.yunzheng.space
@@ -928,6 +928,7 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt
+2a03:94e3:2317::                        # dns.anon.no
 2a03:b0c0:1:d0::ebe:d001                # doh.dnscrypt.uk
 2a03:b0c0:3:d0::2b46:d001               # c.cicitt.ch
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
@@ -1015,13 +1016,12 @@
 2a0b:4341:704:24:5054:ff:fe91:8a6c      # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0b:4341:b02:166:5054:ff:fe53:ab1      # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0b:4342:1a32:f:5054:ff:fe48:d17f      # dns.nextdns.io
-2a0b:4342:1a82:154:5054:ff:feef:b4de    # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2a0b:4342:1a82:154:5054:ff:feef:b4de    # dns.nextdns.io, dns2.nextdns.io
 2a0c:16c0:505:19b::285a                 # ada.openbld.net
 2a0c:3d00:11:21::59:37                  # nsc.torgues.net
 2a0c:4ac1:29::2                         # dns.dnsguard.pub
 2a0c:4ac1:29::3                         # dns.dnsguard.pub
 2a0c:5700:3133:650:96d5:99ff:fe8b:74f4  # sto02.dnscry.pt
-2a0c:5700:3133:650:ba68:95ff:fe53:3d16  # dns.anon.no
 2a0c:59c0:19::3                         # nl-ams.doh.sb, ru-mow.doh.sb
 2a0c:82c0::1                            # doh.suche.org
 2a0c:8901::53                           # dns.dnshome.de
