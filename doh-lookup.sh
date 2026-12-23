@@ -18,11 +18,13 @@ cache_domains="doh.dns.apple.com doh.dns.apple.com.v.aaplimg.com dns.nextdns.io 
 noip_domains="mask-api.icloud.com mask-h2.icloud.com mask.icloud.com"
 ecs_domains="alidns.com aaplimg.com apple.com nextdns.io openbld.net"
 ecs_views="8.8.8.8,73.0.0.0/24 8.8.8.8,79.192.0.0/24 8.8.8.8,95.24.0.0/24 8.8.8.8,49.36.0.0/24 8.8.8.8,123.112.0.0/24 8.8.8.8,126.0.0.0/24 8.8.8.8,1.120.0.0/24"
+doh_query="/dns-query?dns=AAABAAABAAAAAAAAB2V4YW1wbGUDY29tAAABAAE"
 dig_tool="$(command -v dig)"
 awk_tool="$(command -v awk)"
 srt_tool="$(command -v sort)"
 cat_tool="$(command -v cat)"
 nc_tool="$(command -v nc)"
+curl_tool="$(command -v curl)"
 : >"./ipv4.tmp"
 : >"./ipv6.tmp"
 : >"./ipv4_ecs.tmp"
@@ -31,12 +33,15 @@ nc_tool="$(command -v nc)"
 : >"./ipv6_cache.tmp"
 : >"./domains.tmp"
 : >"./domains_abandoned.tmp"
+: >"./probe.tmp"
+: >"./confirmed.tmp"
 [ -f "./doh-ipv4.txt" ] || : >"./doh-ipv4.txt"
 [ -f "./doh-ipv6.txt" ] || : >"./doh-ipv6.txt"
+[ -f "./doh-ipv4_confirmed.txt" ] || : >"./doh-ipv4_confirmed.txt"
 
 # sanity pre-checks
 #
-if [ ! -x "${dig_tool}" ] || [ ! -x "${awk_tool}" ] || [ ! -x "${srt_tool}" ] || [ ! -x "${cat_tool}" ] || [ ! -x "${nc_tool}" ] || [ ! -s "${input}" ]; then
+if [ ! -x "${dig_tool}" ] || [ ! -x "${awk_tool}" ] || [ ! -x "${srt_tool}" ] || [ ! -x "${cat_tool}" ] || [ ! -x "${nc_tool}" ] || [ ! -x "${curl_tool}" ] || [ ! -s "${input}" ]; then
 	printf "%s\n" "ERR: base pre-processing check failed"
 	exit 1
 fi
@@ -257,10 +262,70 @@ END {
 "${srt_tool}" -b -u "./domains.tmp" >"./doh-domains.txt"
 "${srt_tool}" -b -u "./domains_abandoned.tmp" >"./doh-domains_abandoned.txt"
 
+# confirmation step, probe the IPv4/domain pairs with a real DoH request (example.com, type A),
+# already confirmed pairs are kept without a new probe as long as they are part of the regular list
+#
+"${awk_tool}" '
+{
+	ip=$1
+	sub(/^[^#]*#[ \t]*/, "")
+	n=split($0, dom, /,[ \t]*/)
+	for (i=1; i<=n; i++) {
+		if (FILENAME == ARGV[1])
+			known[ip,dom[i]]
+		else if ((ip,dom[i]) in known)
+			print ip, dom[i] >"./confirmed.tmp"
+		else
+			print ip, dom[i] >"./probe.tmp"
+	}
+}
+' "./doh-ipv4_confirmed.txt" "./doh-ipv4.txt"
+printf "%s\n" "::: Start DOH-confirmation, known/new pairs: $("${awk_tool}" 'END{printf "%d",NR}' "./confirmed.tmp")/$("${awk_tool}" 'END{printf "%d",NR}' "./probe.tmp")"
+cnt="0"
+while read -r ip domain; do
+	(
+		out="$("${curl_tool}" -s -o /dev/null --noproxy '*' --connect-timeout 3 --max-time 5 --resolve "${domain}:443:${ip}" \
+			-H "accept: application/dns-message" -w '%{http_code} %{content_type}' "https://${domain}${doh_query}" 2>/dev/null)"
+		case "${out}" in
+		"200 application/dns-message"*)
+			printf "%s %s\n" "${ip}" "${domain}" >>"./confirmed.tmp"
+			;;
+		esac
+	) &
+	cnt="$((cnt + 1))"
+	hold="$((cnt % 100))"
+	[ "${hold}" = "0" ] && wait
+done <"./probe.tmp"
+wait
+
+# IPv4 by confirmed pair, IPv6 derived from the confirmed domains
+#
+for proto in 4 6; do
+	"${awk_tool}" -v proto="${proto}" '
+	FILENAME == ARGV[1] {
+		ok[proto == 4 ? $1 " " $2 : $2]
+		next
+	}
+	{
+		ip=$1
+		out=""
+		sub(/^[^#]*#[ \t]*/, "")
+		n=split($0, dom, /,[ \t]*/)
+		for (i=1; i<=n; i++)
+			if ((proto == 4 ? ip " " dom[i] : dom[i]) in ok)
+				out=(out ? out ", " dom[i] : dom[i])
+		if (out)
+			printf (proto == 4 ? "%-20s# %s\n" : "%-40s# %s\n"), ip, out
+	}
+	' "./confirmed.tmp" "./doh-ipv${proto}.txt" >"./doh-ipv${proto}_confirmed.txt"
+done
+
 # prepare additional json output
 #
 "${awk_tool}" 'BEGIN{print "["} {printf "%s\"%s\"", (NR>1?",\n":""), $1} END{print "\n]"}' ./doh-ipv4.txt >./doh-ipv4.json
 "${awk_tool}" 'BEGIN{print "["} {printf "%s\"%s\"", (NR>1?",\n":""), $1} END{print "\n]"}' ./doh-ipv6.txt >./doh-ipv6.json
+"${awk_tool}" 'BEGIN{print "["} {printf "%s\"%s\"", (NR>1?",\n":""), $1} END{print "\n]"}' ./doh-ipv4_confirmed.txt >./doh-ipv4_confirmed.json
+"${awk_tool}" 'BEGIN{print "["} {printf "%s\"%s\"", (NR>1?",\n":""), $1} END{print "\n]"}' ./doh-ipv6_confirmed.txt >./doh-ipv6_confirmed.json
 "${awk_tool}" 'BEGIN{print "["} {printf "%s\"%s\"", (NR>1?",\n":""), $1} END{print "\n]"}' ./doh-domains.txt >./doh-domains.json
 "${awk_tool}" 'BEGIN{print "["} {printf "%s\"%s\"", (NR>1?",\n":""), $1} END{print "\n]"}' ./doh-domains_abandoned.txt >./doh-domains_abandoned.json
 
@@ -274,6 +339,8 @@ cnt_ecsv4="$("${awk_tool}" 'FILENAME!="./ipv4_ecs.tmp"{b[$1];next}!($1 in b)&&!s
 cnt_ecsv6="$("${awk_tool}" 'FILENAME!="./ipv6_ecs.tmp"{b[$1];next}!($1 in b)&&!s[$1]++{c++}END{printf "%d",c}' "./ipv6_cache.tmp" "./ipv6.tmp" "./ipv6_ecs.tmp" 2>/dev/null)"
 cnt_ipv4="$("${awk_tool}" 'END{printf "%d",NR}' "./doh-ipv4.txt" 2>/dev/null)"
 cnt_ipv6="$("${awk_tool}" 'END{printf "%d",NR}' "./doh-ipv6.txt" 2>/dev/null)"
+cnt_conf4="$("${awk_tool}" 'END{printf "%d",NR}' "./doh-ipv4_confirmed.txt" 2>/dev/null)"
+cnt_conf6="$("${awk_tool}" 'END{printf "%d",NR}' "./doh-ipv6_confirmed.txt" 2>/dev/null)"
 doh_end="$(date "+%s")"
 doh_duration="$(((doh_end - doh_start) / 60))m $(((doh_end - doh_start) % 60))s"
-printf "%s\n" "::: Finished DOH-processing, duration: ${doh_duration}, cachev4/cachev6: ${cnt_cache_tmpv4}/${cnt_cache_tmpv6}, all/unique IPv4: ${cnt_tmpv4}/${cnt_ipv4}, all/unique IPv6: ${cnt_tmpv6}/${cnt_ipv6}, ECS-only IPv4/IPv6: ${cnt_ecsv4}/${cnt_ecsv6}"
+printf "%s\n" "::: Finished DOH-processing, duration: ${doh_duration}, cachev4/cachev6: ${cnt_cache_tmpv4}/${cnt_cache_tmpv6}, all/unique IPv4: ${cnt_tmpv4}/${cnt_ipv4}, all/unique IPv6: ${cnt_tmpv6}/${cnt_ipv6}, ECS-only IPv4/IPv6: ${cnt_ecsv4}/${cnt_ecsv6}, confirmed IPv4/IPv6: ${cnt_conf4}/${cnt_conf6}"
