@@ -17,8 +17,6 @@ jobs:
       - name: Run DoH check
         run: sh ./doh-check.sh
 
-      - name: Upload result
-        uses: actions/upload-artifact@v7
-        with:
-          name: doh-check
-          path: doh-check.txt
+      # plain log output, no additional action required
+      - name: Show result
+        run: cat ./doh-check.txt
