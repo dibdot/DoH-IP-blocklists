@@ -52,7 +52,6 @@
 2001:470:28:286:1::                     # ns.trcnet.fi
 2001:470:28:287:1::                     # ns.trcnet.fi
 2001:470:28:aa2:1::                     # ns.trcnet.fi
-2001:470:36:3fc:0:feed:dad:b055         # dns.repinger.com
 2001:470:f829:8593:3::7                 # doh.max.net.id
 2001:4860:4860::64                      # dns64.dns.google
 2001:4860:4860::6464                    # dns64.dns.google
@@ -130,8 +129,8 @@
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:26e8::10                  # dns.surobe.com
+2003:180:2:4000:0:4:0:53                # dns.telekom.de
 2003:180:2::4:0:53                      # dns.telekom.de
-2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2003:a:36f:4f00::1                      # dns.faked.org
@@ -242,8 +241,8 @@
 2600:1f28:14:800:1b5c:48a8:55b7:9d55    # dns.api.globus.org
 2600:1f28:14:801:c65c:cf89:d236:c02b    # dns.api.globus.org
 2600:1f28:14:802:f7e8:f9f:8e04:4dcf     # dns.api.globus.org
-2600:1f28:60:800:4fc0:e4a1:31e1:6ad8    # dns.api.preview.globus.org
-2600:1f28:60:800:784c:cbeb:738e:3c8c    # dns.api.test.globuscs.info
+2600:1f28:60:800:1a0d:45e5:69c1:e7ef    # dns.api.test.globuscs.info
+2600:1f28:60:800:95b9:c021:6de5:3085    # dns.api.preview.globus.org
 2600:1f28:60:800:ccaa:1408:fce8:8aa1    # dns.api.integration.globuscs.info
 2600:1f28:60:800:d77e:7ed1:ee6b:b8a1    # dns.api.staging.globuscs.info
 2600:1f28:60:800:ecfb:7000:18cc:392c    # dns.api.sandbox.globuscs.info
@@ -275,14 +274,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:2918:1000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:4e00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:5000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:5c00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:9600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:9800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:ca00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:2918:cc00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:1400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:4000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:5400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:6600:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:7600:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:8800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:a800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:20be:e400:f:5c7a:55c0:93a1    # eth.link
 2602:2b7:d01:c295::b:18                 # mci01.dnscry.pt
 2602:f3ff:83::64                        # dns64.dns.yunzheng.space
 2602:f3ff:83::83                        # dns.yunzheng.space
@@ -595,10 +594,6 @@
 2606:4700::6812:7922                    # dns.surfshark.com
 2606:4700::6812:8c1                     # dns.gamban.com
 2606:4700::6812:9c1                     # dns.gamban.com
-2606:50c0:8000::153                     # getdnsapi.net
-2606:50c0:8001::153                     # getdnsapi.net
-2606:50c0:8002::153                     # getdnsapi.net
-2606:50c0:8003::153                     # getdnsapi.net
 2606:6080:2001:1099::a                  # yyz01.dnscry.pt
 2606:6080:2001:10c5::a                  # pidoh.mapledns.net
 2606:65c0:10:20e:1621:d963:131c:bd4c    # las01.dnscry.pt
@@ -769,6 +764,7 @@
 2a01:4f8:10a:11ef::2                    # pihole1.hoerli.net
 2a01:4f8:10a:269e::2                    # dns.luma-medien.com
 2a01:4f8:13b:3407::face                 # dns.digitalsize.net
+2a01:4f8:141:1063:1::3                  # doh.niyawe.de
 2a01:4f8:141:501d::333                  # de.dns.privex.io
 2a01:4f8:141:edd:1::101                 # dns01.flm9.net
 2a01:4f8:171:1f15::1                    # dns.coderoria.com
@@ -791,6 +787,7 @@
 2a01:4f8:2200:44a1::baad:c0d            # dns.vault81.de
 2a01:4f8:2200:44a1::baad:c0de           # dns.ourvau.lt, dns.redvau.lt
 2a01:4f8:241:4d06::2                    # dns.ihaveacloud.com
+2a01:4f8:a0:6396:1::3                   # doh.niyawe.de
 2a01:4f8:c010:21c1::1                   # hole.elbschloss.xyz
 2a01:4f8:c010:8c35::175                 # dnsforge.de
 2a01:4f8:c010:a181::1                   # doh.luigi.nexific.it
@@ -819,6 +816,7 @@
 2a01:4f9:3100:3b2b:0:a:0:21             # dns.envs.net
 2a01:4f9:c010:2b9f::2                   # fuchur.pentament.de
 2a01:4f9:c010:9863::1                   # resolver-eu.haringstad.com
+2a01:4f9:c010:d7f4::1                   # dns.anon.no
 2a01:4f9:c010:e00e::2                   # dns.vaioswolke.xyz
 2a01:4f9:c011:aa31::1                   # kids.ns.nwps.fi
 2a01:4f9:c011:addc::1                   # dns.braene.com
@@ -874,8 +872,8 @@
 2a02:24d8:71:f213::86:9                 # adguard.bonis.de
 2a02:29b8:8001:4::a                     # zrh01.dnscry.pt
 2a02:4780:14:5ad4::1                    # dns.redhosting.com.ar
-2a02:4780:50:7c56:cc19:4984:d1c1:fe23   # blockerads.multimediaconcept.fr
-2a02:4780:51:e7a3:9761:6e1a:f89b:49e    # blockerads.multimediaconcept.fr
+2a02:4780:4e:4751:b5fd:19c9:c2f5:5aa8   # blockerads.multimediaconcept.fr
+2a02:4780:50:7a72:8483:a26d:ee88:21a    # blockerads.multimediaconcept.fr
 2a02:6b8:0:1::feed:a11                  # family.dot.dns.yandex.net, secondary.family.dns.yandex.ru
 2a02:6b8:0:1::feed:bad                  # safe.dot.dns.yandex.net, secondary.safe.dns.yandex.ru
 2a02:6b8:0:1::feed:ff                   # common.dot.dns.yandex.net, secondary.dns.yandex.ru
@@ -905,7 +903,6 @@
 2a03:4000:32:16a::1                     # vorlif.org
 2a03:4000:38:20e::853                   # dns.kernel-error.de
 2a03:4000:42:6c5::1                     # dns.bermeitinger.eu
-2a03:4000:47:8b::1                      # dns.kescher.at
 2a03:4000:4d:c92:88c0:96ff:fec6:b9d     # www.morbitzer.de
 2a03:4000:51:be:c458:19ff:fe28:b481     # dns.immanuelschaffer.de
 2a03:4000:52:be:38fd:75ff:fef8:852a     # adguard.pangerl.it
@@ -921,7 +918,6 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt
-2a03:94e3:2317::                        # dns.anon.no
 2a03:b0c0:1:d0::ebe:d001                # doh.dnscrypt.uk
 2a03:b0c0:3:d0::2b46:d001               # c.cicitt.ch
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
@@ -995,6 +991,7 @@
 2a09::                                  # dns.sb, doh.sb, public-dns-a.dns.sb
 2a09:a707:169::                         # dns.surfsharkdns.com
 2a09:cd46:f:429e::5                     # dub01.dnscry.pt
+2a0a:4cc0:0:f31::1                      # dns.kescher.at
 2a0a:4cc0:c0:ce1:8893:26ff:fef4:a7e6    # dns.kapite.in
 2a0a:51c0::7fe                          # dns.lars-lehmann.net
 2a0a:51c1:a:ea::                        # dnsbunker.org
@@ -1063,6 +1060,7 @@
 2a11:2646:1:2::4                        # dns.as212683.net
 2a11:2646:1:2::5                        # dns.as212683.net
 2a11:3::66                              # au-syd.doh.sb
+2a11:6c7:f07:1b2:bf20:8516:eaba:793b    # dns.repinger.com
 2a11:6c7:f07:6ec::2                     # dns.ningkelle.id, family.dns.ningkelle.id
 2a11:7980:2:110::2                      # doh.immerda.ch
 2a11:8080::53                           # sg-sin.doh.sb
