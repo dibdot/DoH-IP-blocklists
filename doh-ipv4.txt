@@ -20,6 +20,7 @@
 3.213.82.6          # dns.api.test.globuscs.info
 3.213.253.185       # dns8.org
 3.219.186.205       # dns.watch
+3.227.205.49        # httpdns-push.heytapmobile.com
 4.150.168.57        # dns.safesurfer.co.nz
 5.2.72.7            # dns.skrep.eu
 5.2.75.75           # doh.nl.ahadns.net, dot.nl.ahadns.net
@@ -201,10 +202,9 @@
 31.97.249.178       # dns.redhosting.com.ar
 31.130.200.100      # doh.datahata.by
 31.202.133.115      # dns.ha-dvin.pp.ua
-32.193.220.76       # httpdns-push.heytapmobile.com
+32.198.155.187      # httpdns-push.heytapmobile.com
 32.200.5.254        # dns.api.integration.globuscs.info
 32.200.201.175      # dns.watch
-32.202.3.132        # httpdns-push.heytapmobile.com
 34.54.225.106       # dns4me.net
 34.80.137.209       # bluemood.me
 34.85.128.249       # dns.bitdefender.net, nvi-dns.bitdefender.net
@@ -212,8 +212,6 @@
 34.159.232.134      # fra-dns.bitdefender.net
 34.171.234.178      # dns.akbxr.com
 34.226.54.236       # dns.api.globus.org
-35.169.18.172       # httpdns-push.heytapmobile.com
-35.173.156.71       # httpdns-push.heytapmobile.com
 35.190.14.201       # use-application-dns.net
 35.192.98.208       # iow-dns.bitdefender.net
 35.206.240.111      # doh.best
@@ -264,7 +262,9 @@
 43.164.138.85       # blog.kimiblock.top
 43.166.165.248      # us.dns.cooldns.one
 43.169.15.124       # dns.233py.com, doh.233py.com, edns.233py.com, i.233py.com, ndns.233py.com, sdns.233py.com, wdns.233py.com
+43.174.246.33       # doh.totoro.pub
 43.174.247.33       # doh.totoro.pub
+44.194.130.225      # httpdns-push.heytapmobile.com
 44.206.90.74        # dns.api.test.globuscs.info
 44.208.83.180       # dns.flightspace.net
 44.232.93.239       # ad.justincounts.com
@@ -351,6 +351,7 @@
 46.253.255.81       # dns.hanmey.de
 47.76.127.217       # adguard.beliefanx.cn
 47.91.170.222       # adguard.beliefanx.cn
+47.100.30.152       # dns.23-4.cn
 47.100.62.161       # agh.xinfeng16m.top
 47.107.121.125      # dns.ikataruto.com
 47.243.233.55       # sunnygyl.com
@@ -390,6 +391,7 @@
 51.159.35.205       # dns.lepilleur.com
 51.159.67.129       # dns.novg.net
 51.159.138.172      # dns.wargan.io
+51.161.115.44       # cleanbrowsing.org
 51.178.29.75        # dns.alloxr.info
 51.178.82.98        # dns.crystalyx.net
 51.178.136.114      # dns.hellozhao.com
@@ -410,19 +412,20 @@
 54.77.124.213       # ie01.dns4me.net
 54.79.3.18          # au01.dns4me.net
 54.84.240.235       # dns.flightspace.net
+54.89.93.108        # httpdns-push.heytapmobile.com
 54.90.232.69        # doth.huque.com
 54.146.8.158        # dns.api.staging.globuscs.info
 54.152.205.66       # dns.api.sandbox.globuscs.info
 54.158.110.114      # dns.watch
 54.169.113.231      # sg01.dns4me.net
 54.172.110.180      # us02.dns4me.net
+54.173.220.218      # httpdns-push.heytapmobile.com
 54.187.149.240      # us01.dns4me.net
 54.192.55.54        # ricko.is
 54.192.55.71        # ricko.is
 54.192.55.73        # ricko.is
 54.192.55.95        # ricko.is
 54.198.149.34       # dns.api.globus.org
-54.205.108.169      # httpdns-push.heytapmobile.com
 54.224.16.96        # dns.pumpkinvrar.com
 54.227.238.208      # dns.api.staging.globuscs.info
 54.236.202.24       # dns.api.sandbox.globuscs.info
@@ -451,7 +454,9 @@
 65.20.80.92         # dns.iamanuragh.in
 65.21.252.201       # tuu01.dnscry.pt
 65.21.253.73        # fi-hel-w-f-2.nashkan.net
-66.33.60.130        # arashi.net.eu.org
+65.108.54.17        # dns.anon.no
+66.33.60.35         # arashi.net.eu.org
+66.33.60.67         # arashi.net.eu.org
 66.55.159.186       # dnswebvsn.com
 66.92.214.119       # b-ii.com
 66.175.223.143      # dns.stirringphoto.com
@@ -477,7 +482,6 @@
 75.119.137.239      # dns.christian.moe, dns.imchristian.de
 76.76.2.11          # family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com
 76.76.2.22          # dns.controld.com
-76.76.21.22         # arashi.net.eu.org
 77.24.198.209       # 3dns.eu
 77.68.29.63         # ahoj.email
 77.68.50.239        # dns.connect.fail
@@ -589,7 +593,7 @@
 88.198.115.22       # ns.ral9005.org
 88.198.122.154      # hard.dnsforge.de
 88.208.224.60       # ahoj.email, zakaria.website
-88.223.87.111       # blockerads.multimediaconcept.fr
+88.223.87.157       # blockerads.multimediaconcept.fr
 89.32.32.32         # resolver.sunet.se
 89.43.174.10        # zdn.ro
 89.57.45.206        # dns.farshidhakimy.de
@@ -642,12 +646,12 @@
 94.23.71.64         # dns.clanto.cloud, dns.scuola.org
 94.26.35.57         # zrh01.dnscry.pt
 94.130.135.203      # dns.digitalsize.net
-94.140.14.14        # dns.adguard-dns.com, dns.adguard.com
+94.140.14.14        # dns.adguard-dns.com, dns.adguard.com, dns.technostriker.com
 94.140.14.15        # dns-family.adguard.com, family.adguard-dns.com
 94.140.14.49        # d.adguard-dns.com
 94.140.14.140       # dns-unfiltered.adguard.com, unfiltered.adguard-dns.com
 94.140.14.141       # dns-unfiltered.adguard.com, unfiltered.adguard-dns.com
-94.140.15.15        # dns.adguard-dns.com, dns.adguard.com
+94.140.15.15        # dns.adguard-dns.com, dns.adguard.com, dns.technostriker.com
 94.140.15.16        # dns-family.adguard.com, family.adguard-dns.com
 94.142.242.248      # dns.sindominio.net
 94.198.159.3        # doh.sidnlabs.nl
@@ -673,14 +677,15 @@
 96.44.178.68        # dns.foxyfy.net
 96.106.7.234        # doh.xfinity.com, doh2.gslb2.xfinity.com
 96.113.151.145      # dot.xfinity.com
-98.80.158.163       # httpdns-push.heytapmobile.com
 98.94.251.33        # dns.api.globus.org
 99.79.182.170       # ca01.dns4me.net
 99.80.192.194       # doh.kidzonet.io
 99.83.224.181       # dns.faze.dev, dns.pumplex.com, dns.swin.pro, ikarosalpha.xyz
 100.29.119.37       # dns.api.integration.globuscs.info
 100.48.129.251      # dns.watch
+100.51.128.39       # httpdns-push.heytapmobile.com
 100.52.77.186       # dns.api.staging.globuscs.info
+100.55.104.30       # httpdns-push.heytapmobile.com
 101.6.6.6           # dns.tuna.tsinghua.edu.cn
 101.34.229.193      # sukidayo.eu.org
 101.101.101.101     # dns.twnic.tw
@@ -944,8 +949,8 @@
 129.151.161.172     # dns.daemon.za.net
 129.153.224.48      # dart.kpsn.org
 129.154.217.90      # kr1.ooroot.com
-129.212.134.63      # catchen121299.top, dns.daarrk.tech, hungary.privacy-dns.pw, india.privacy-dns.pw, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, nanopi.cybergroove.net, romania.privacy-dns.pw, sweden.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
-129.212.146.52      # catchen121299.top, dns.daarrk.tech, hungary.privacy-dns.pw, india.privacy-dns.pw, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, nanopi.cybergroove.net, romania.privacy-dns.pw, sweden.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
+129.212.134.63      # catchen121299.top, d2.shabi.icu, dns.daarrk.tech, hungary.privacy-dns.pw, india.privacy-dns.pw, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, nanopi.cybergroove.net, romania.privacy-dns.pw, sweden.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
+129.212.146.52      # catchen121299.top, d2.shabi.icu, dns.daarrk.tech, hungary.privacy-dns.pw, india.privacy-dns.pw, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, nanopi.cybergroove.net, romania.privacy-dns.pw, sweden.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
 129.213.138.95      # adguard.senthil.us
 130.59.31.80        # switch.ch
 130.59.31.248       # dns.switch.ch
@@ -968,7 +973,7 @@
 132.145.98.168      # emby.rasp.tv
 132.226.217.133     # krtekvpn.duckdns.org
 133.167.212.21      # adfiltro.fun, alleesph.online, doh.cnetwork.cloud
-133.167.212.22      # 3jjxxl.tech, callies-online.site, cloudbenders.fun, d2.shabi.icu, greatideasforlife.lol, kavkaz.monster, najiakeji.top, polisitogel.beauty, polisitogel.hair, qqmcfw.tech, xbcpb668.com
+133.167.212.22      # 3jjxxl.tech, callies-online.site, cloudbenders.fun, greatideasforlife.lol, kavkaz.monster, najiakeji.top, polisitogel.beauty, polisitogel.hair, qqmcfw.tech, xbcpb668.com
 134.102.20.20       # ines.zfn.uni-bremen.de
 134.169.34.57       # doh.ibr.cs.tu-bs.de
 134.195.187.39      # blocker.thethorsens.org
@@ -983,13 +988,11 @@
 136.243.156.176     # dns.coderoria.com
 136.244.65.20       # v.dnscrypt.uk
 137.66.7.89         # max.rethinkdns.com
-137.220.48.110      # cleanbrowsing.org
 138.2.72.94         # tuandns.duckdns.org
 138.2.75.228        # 123000123.xyz
 138.2.122.236       # dns.eliv.kr
 138.2.123.220       # dns.moonssif.com
 138.3.250.240       # dns.almir1904.eu
-138.199.149.249     # blank.dnsforge.de
 138.199.222.186     # dns.is0mino.com
 138.236.128.100     # cluster-0.gac.edu
 138.236.128.101     # cluster-1.gac.edu
@@ -1057,7 +1060,7 @@
 147.78.178.172      # de-fra.doh.sb
 147.78.178.173      # de-fra.doh.sb
 147.78.178.174      # de-fra.doh.sb
-147.79.79.145       # blockerads.multimediaconcept.fr
+147.79.72.200       # blockerads.multimediaconcept.fr
 147.162.22.1        # galileo.math.unipd.it
 147.189.136.104     # yul01.dnscry.pt
 147.189.136.183     # ymq01.dnscry.pt
@@ -1161,7 +1164,6 @@
 160.119.234.156     # jnb02.dnscry.pt
 160.119.253.209     # sa01.dns4me.net
 160.191.182.216     # blr01.dnscry.pt
-160.202.238.204     # dns.23-4.cn
 160.250.95.28       # dns.hakim.one
 160.251.64.80       # atris.cyou, deep-henchman-excuse.cfd, lesuo.top, myatris.sbs, xholgm.top
 161.35.136.3        # doh-primary-pool.goodbyegambling.com
@@ -1398,7 +1400,6 @@
 178.248.239.174     # comss.ru
 182.8.212.222       # dns.velyn.my.id
 183.171.200.162     # punono.duckdns.org
-184.192.112.59      # httpdns-push.heytapmobile.com
 185.16.60.194       # doh.webnmail.de
 185.37.252.146      # ee-tll.doh.sb
 185.37.252.147      # ee-tll.doh.sb
@@ -1436,6 +1437,7 @@
 185.134.196.54      # rdns.faelix.net
 185.134.196.55      # rdns.faelix.net
 185.150.99.255      # doh.ffmuc.net, dot.ffmuc.net
+185.150.189.166     # solaxy.live
 185.156.205.20      # dns.neeb.it
 185.165.44.164      # grr01.dnscry.pt
 185.181.61.24       # ns4.opennameserver.org
@@ -1508,7 +1510,6 @@
 193.112.16.45       # dns.b612.me
 193.112.107.80      # dns.b612.me
 193.122.103.253     # adblock.leenit.kr
-193.123.64.47       # dns.technostriker.com
 193.123.255.236     # dns.txq.life
 193.142.58.115      # dns.foxyfy.net, ro-bu.foxyfy.net
 193.180.80.1        # dns.blokada.org
@@ -1542,7 +1543,6 @@
 194.242.2.9         # all.dns.mullvad.net
 195.3.221.162       # waw01.dnscry.pt, waw02.dnscry.pt
 195.4.132.2         # tributh.net
-195.35.113.73       # dns.anon.no
 195.38.160.7        # dns.cctld.kg
 195.72.60.66        # sto01.dnscry.pt
 195.80.119.99       # dns.cert.ee
@@ -1602,7 +1602,7 @@
 208.67.222.123      # familyshield.opendns.com, resolver1-fs.opendns.com
 208.67.222.222      # dns.opendns.com, dns.umbrella.com, resolver1.opendns.com
 208.91.197.46       # dnsenc.com
-209.38.63.194       # catchen121299.top, dns.daarrk.tech, hungary.privacy-dns.pw, india.privacy-dns.pw, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, nanopi.cybergroove.net, romania.privacy-dns.pw, sweden.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
+209.38.63.194       # catchen121299.top, d2.shabi.icu, dns.daarrk.tech, hungary.privacy-dns.pw, india.privacy-dns.pw, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, nanopi.cybergroove.net, romania.privacy-dns.pw, sweden.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
 209.135.170.51      # iah01.dnscry.pt
 209.182.225.103     # sea01.dnscry.pt
 209.208.26.145      # dns.dyn1.de
@@ -1616,7 +1616,6 @@
 212.19.134.52       # ada.openbld.net
 212.60.61.246       # doh.quickline.ch, dot.quickline.ch
 212.60.63.246       # doh.quickline.ch, dot.quickline.ch
-212.92.105.22       # solaxy.live
 212.95.35.26        # ada.openbld.net
 212.132.117.52      # dns.peb-schmidt.de
 212.185.200.25      # dns1.conne.net
@@ -1643,8 +1642,8 @@
 216.238.80.219      # helios.plan9-dns.com
 216.245.140.20      # man01.dnscry.pt
 216.250.97.148      # hkg02.dnscry.pt
+217.0.43.50         # dns.telekom.de
 217.0.43.114        # dns.telekom.de
-217.0.43.162        # dns.telekom.de
 217.69.4.29         # nsec.arnor.org
 217.91.179.72       # doh.kekew.info
 217.146.2.63        # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
