@@ -48,7 +48,7 @@
 2001:4b98:dc2:41:216:3eff:fece:3e55     # dns.hostux.net
 2001:4ba0:cafe:3d2::1                   # ns2.opennameserver.org
 2001:550:2:dc::5e:2                     # doh1.b-cdn.net
-2001:558:fd00:ca::a                     # doh.xfinity.com, doh2.gslb2.xfinity.com
+2001:558:fd00:ca::5                     # doh.xfinity.com, doh2.gslb2.xfinity.com
 2001:620:0:ff::2                        # dns.switch.ch
 2001:620:0:ff::3                        # dns.switch.ch
 2001:678:6d4:5080::3dea:109             # kiv01.dnscry.pt
@@ -99,7 +99,7 @@
 2001:df4:1840:9f::a                     # jhb01.dnscry.pt
 2001:df4:adc1:31::a                     # dns.hakim.one
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
-2003:180:2:7000:0:4:0:53                # dns.telekom.de
+2003:180:2:1000:0:4:0:53                # dns.telekom.de
 2003:180:2:8100:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:a:36f:4f00::1                      # dns.faked.org
@@ -248,6 +248,7 @@
 2603:c024:8005:35ad:1440:2400:1430:1440 # dns.d94.xyz
 2603:c024:9:35af:19c7:3532:ac18:f4b9    # dns.moonssif.com
 2603:c024:c012:57ac:ee9d:55c3:e00e:a82d # hitian.me
+2603:c026:8004:3d00::53                 # dns.technostriker.com
 2604:180:f3::132                        # dns.sev.monster
 2604:2dc0:101:200::28d4                 # dns.dns-53.us
 2604:2dc0:101:200::438a                 # dns.dns-53.com
@@ -522,7 +523,6 @@
 2a01:4f8:c17:2c61::213                  # hard.dnsforge.de
 2a01:4f8:c17:4fbc::2                    # clean.dnsforge.de
 2a01:4f8:c17:739a::2                    # fdns2.dismail.de
-2a01:4f8:c17:7aa5::249                  # blank.dnsforge.de
 2a01:4f8:c17:de8b::1                    # dns.deadsec.net
 2a01:4f8:c17:f85c::1                    # dns.nick-slowinski.de
 2a01:4f9:2b:1305::2                     # dns.froth.zone
@@ -598,7 +598,6 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt
-2a03:94e3:2317::                        # dns.anon.no
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
 2a03:cfc0:8000:26::c303:dda2            # waw01.dnscry.pt, waw02.dnscry.pt
 2a03:d780:0:196::3e84:56af              # huv01.dnscry.pt
@@ -665,6 +664,7 @@
 2a0c:4ac1:29::2                         # dns.dnsguard.pub
 2a0c:4ac1:29::3                         # dns.dnsguard.pub
 2a0c:5700:3133:650:96d5:99ff:fe8b:74f4  # sto02.dnscry.pt
+2a0c:5700:3133:650:ba68:95ff:fe53:3d16  # dns.anon.no
 2a0c:59c0:19::3                         # nl-ams.doh.sb, ru-mow.doh.sb
 2a0c:8901::53                           # dns.dnshome.de
 2a0c:8902::53                           # dns.dnshome.de
