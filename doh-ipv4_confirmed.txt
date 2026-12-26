@@ -24,6 +24,7 @@
 5.135.96.36         # secure.hafnova.com
 5.152.130.27        # dns.pesaventofilippo.com
 5.161.43.197        # dns.nextdns.io
+5.161.191.104       # dns.smartguard.io
 5.175.180.171       # dus01.dnscry.pt
 5.182.115.74        # dns.as212683.net
 5.182.115.75        # dns.as212683.net
@@ -233,7 +234,6 @@
 45.155.37.165       # cvt01.dnscry.pt
 45.249.91.150       # jhb01.dnscry.pt
 46.4.94.249         # dns.3wv.de
-46.4.112.109        # doh.niyawe.de
 46.38.231.33        # ag.marschi.de
 46.38.234.60        # dns.murgi.de
 46.165.221.100      # cryptostorm.is
@@ -314,8 +314,7 @@
 65.20.73.163        # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io
 65.20.80.92         # dns.iamanuragh.in
 65.21.252.201       # tuu01.dnscry.pt
-66.33.60.35         # arashi.net.eu.org
-66.33.60.193        # arashi.net.eu.org
+66.33.60.67         # arashi.net.eu.org
 66.55.159.186       # dnswebvsn.com
 66.175.223.143      # dns.stirringphoto.com
 66.187.4.39         # las01.dnscry.pt
@@ -331,6 +330,7 @@
 74.208.208.172      # dns.narl.app
 76.76.2.11          # family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com
 76.76.2.22          # dns.controld.com
+76.76.21.241        # arashi.net.eu.org
 77.68.50.239        # dns.connect.fail
 77.88.8.1           # common.dot.dns.yandex.net
 77.88.8.2           # safe.dot.dns.yandex.net
@@ -450,14 +450,14 @@
 95.131.202.105      # bts01.dnscry.pt
 95.143.196.16       # huv01.dnscry.pt
 95.179.152.253      # dns.joey01245.nl
-95.179.161.138      # dns.smartguard.io
 95.211.63.68        # ada.openbld.net
 95.215.19.53        # dns.njal.la
 95.216.99.249       # dns.froth.zone
 95.217.11.63        # public.ns.nwps.fi
 95.217.163.17       # juuri.hagezi.org
 96.9.228.27         # hkg01.dnscry.pt
-96.106.7.232        # doh.xfinity.com, doh2.gslb2.xfinity.com
+96.106.7.232        # doh.xfinity.com
+96.106.7.234        # doh2.gslb2.xfinity.com
 99.79.182.170       # ca01.dns4me.net
 99.80.192.194       # doh.kidzonet.io
 101.101.101.101     # dns.twnic.tw
@@ -995,7 +995,6 @@
 213.202.211.221     # ns2.opennameserver.org
 213.226.127.98      # dns.lgprk.com
 213.227.173.235     # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io
-213.239.221.173     # doh.niyawe.de
 216.73.159.26       # zal01.dnscry.pt
 216.108.234.48      # dns.marasov.id
 216.120.201.105     # den01.dnscry.pt
@@ -1005,8 +1004,8 @@
 216.238.80.219      # helios.plan9-dns.com
 216.245.140.20      # man01.dnscry.pt
 216.250.97.148      # hkg02.dnscry.pt
-217.0.43.50         # dns.telekom.de
-217.0.43.114        # dns.telekom.de
+217.0.43.2          # dns.telekom.de
+217.0.43.66         # dns.telekom.de
 217.69.4.29         # nsec.arnor.org
 217.91.179.72       # doh.kekew.info
 217.146.2.63        # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io

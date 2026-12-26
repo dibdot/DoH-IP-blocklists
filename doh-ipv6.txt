@@ -129,8 +129,8 @@
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:26e8::10                  # dns.surobe.com
+2003:180:2:4000:0:4:0:53                # dns.telekom.de
 2003:180:2:7000:0:4:0:53                # dns.telekom.de
-2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2003:a:36f:4f00::1                      # dns.faked.org
@@ -254,7 +254,7 @@
 2600:1f28:60:802:594:3a70:9435:57b1     # dns.api.staging.globuscs.info
 2600:1f28:60:802:59df:319c:5a7e:f4a8    # dns.api.preview.globus.org
 2600:1f28:60:802:8127:dfcc:d1c9:595b    # dns.api.integration.globuscs.info
-2600:1f28:60:802:a916:a320:79d1:40dd    # dns.api.sandbox.globuscs.info
+2600:1f28:60:802:ae74:5eaf:5aac:d62a    # dns.api.sandbox.globuscs.info
 2600:1f28:60:802:c386:eff4:463d:4634    # dns.api.test.globuscs.info
 2600:3c00::f03c:93ff:feca:d2be          # us1.blissdns.net
 2600:3c00:e000:37a::8:0                 # dns.mzjtechnology.com
@@ -274,14 +274,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:28a3:1200:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:7e00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:8400:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:9000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:9e00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:b200:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:d400:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:de00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:1000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:4000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:5400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:6000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:6a00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:a00:f:5c7a:55c0:93a1     # eth.link
+2600:9000:28a3:c000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:e200:f:5c7a:55c0:93a1    # eth.link
 2602:2b7:d01:c295::b:18                 # mci01.dnscry.pt
 2602:f3ff:83::64                        # dns64.dns.yunzheng.space
 2602:f3ff:83::83                        # dns.yunzheng.space
@@ -767,7 +767,6 @@
 2a01:4f8:10a:11ef::2                    # pihole1.hoerli.net
 2a01:4f8:10a:269e::2                    # dns.luma-medien.com
 2a01:4f8:13b:3407::face                 # dns.digitalsize.net
-2a01:4f8:141:1063:1::3                  # doh.niyawe.de
 2a01:4f8:141:501d::333                  # de.dns.privex.io
 2a01:4f8:141:edd:1::101                 # dns01.flm9.net
 2a01:4f8:171:1f15::1                    # dns.coderoria.com
@@ -790,7 +789,6 @@
 2a01:4f8:2200:44a1::baad:c0d            # dns.vault81.de
 2a01:4f8:2200:44a1::baad:c0de           # dns.ourvau.lt, dns.redvau.lt
 2a01:4f8:241:4d06::2                    # dns.ihaveacloud.com
-2a01:4f8:a0:6396:1::3                   # doh.niyawe.de
 2a01:4f8:c010:21c1::1                   # hole.elbschloss.xyz
 2a01:4f8:c010:8c35::175                 # dnsforge.de
 2a01:4f8:c010:a181::1                   # doh.luigi.nexific.it
@@ -819,7 +817,6 @@
 2a01:4f9:3100:3b2b:0:a:0:21             # dns.envs.net
 2a01:4f9:c010:2b9f::2                   # fuchur.pentament.de
 2a01:4f9:c010:9863::1                   # resolver-eu.haringstad.com
-2a01:4f9:c010:d7f4::1                   # dns.anon.no
 2a01:4f9:c010:e00e::2                   # dns.vaioswolke.xyz
 2a01:4f9:c011:aa31::1                   # kids.ns.nwps.fi
 2a01:4f9:c011:addc::1                   # dns.braene.com
@@ -875,8 +872,8 @@
 2a02:24d8:71:f213::86:9                 # adguard.bonis.de
 2a02:29b8:8001:4::a                     # zrh01.dnscry.pt
 2a02:4780:14:5ad4::1                    # dns.redhosting.com.ar
-2a02:4780:4a:1cd7:dc56:9aa5:b964:e60f   # blockerads.multimediaconcept.fr
-2a02:4780:4d:b936:276f:86bd:443c:eb57   # blockerads.multimediaconcept.fr
+2a02:4780:4a:8687:195a:d9b7:ddc3:651e   # blockerads.multimediaconcept.fr
+2a02:4780:4d:575d:fbe1:5b48:6962:c037   # blockerads.multimediaconcept.fr
 2a02:6b8:0:1::feed:a11                  # family.dot.dns.yandex.net, secondary.family.dns.yandex.ru
 2a02:6b8:0:1::feed:bad                  # safe.dot.dns.yandex.net, secondary.safe.dns.yandex.ru
 2a02:6b8:0:1::feed:ff                   # common.dot.dns.yandex.net, secondary.dns.yandex.ru
@@ -1012,6 +1009,7 @@
 2a0c:16c0:505:19b::285a                 # ada.openbld.net
 2a0c:4ac1:29::2                         # dns.dnsguard.pub
 2a0c:4ac1:29::3                         # dns.dnsguard.pub
+2a0c:5700:3133:650:ba68:95ff:fe53:3d16  # dns.anon.no
 2a0c:59c0:19::3                         # nl-ams.doh.sb, ru-mow.doh.sb
 2a0c:82c0::1                            # doh.suche.org
 2a0c:8901::53                           # dns.dnshome.de

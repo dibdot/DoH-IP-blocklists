@@ -98,8 +98,8 @@
 2001:df4:1840:9f::a                     # jhb01.dnscry.pt
 2001:df4:adc1:31::a                     # dns.hakim.one
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
+2003:180:2:4000:0:4:0:53                # dns.telekom.de
 2003:180:2:7000:0:4:0:53                # dns.telekom.de
-2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:a:36f:4f00::1                      # dns.faked.org
 2400:3200::1                            # dns.alidns.com
@@ -492,7 +492,6 @@
 2a01:4f8:10a:11ef::2                    # pihole1.hoerli.net
 2a01:4f8:10a:269e::2                    # dns.luma-medien.com
 2a01:4f8:13b:3407::face                 # dns.digitalsize.net
-2a01:4f8:141:1063:1::3                  # doh.niyawe.de
 2a01:4f8:141:edd:1::101                 # dns01.flm9.net
 2a01:4f8:171:1f15::1                    # dns.coderoria.com
 2a01:4f8:173:fc02:1::a4ae               # doh.wewitro.net
@@ -508,7 +507,6 @@
 2a01:4f8:1c1c:d363::1                   # wurzn.hagezi.org
 2a01:4f8:1c1c:f5e1::1                   # dns.brahma.world
 2a01:4f8:241:4d06::2                    # dns.ihaveacloud.com
-2a01:4f8:a0:6396:1::3                   # doh.niyawe.de
 2a01:4f8:c010:8c35::175                 # dnsforge.de
 2a01:4f8:c010:a181::1                   # doh.luigi.nexific.it
 2a01:4f8:c012:6d76::1                   # dns.alvosec.com
@@ -532,7 +530,6 @@
 2a01:4f9:2b:1305::2                     # dns.froth.zone
 2a01:4f9:3100:3b2b:0:a:0:21             # dns.envs.net
 2a01:4f9:c010:9863::1                   # resolver-eu.haringstad.com
-2a01:4f9:c010:d7f4::1                   # dns.anon.no
 2a01:4f9:c010:e00e::2                   # dns.vaioswolke.xyz
 2a01:4f9:c011:aa31::1                   # kids.ns.nwps.fi
 2a01:4f9:c011:b84e::1                   # tuu01.dnscry.pt
@@ -668,6 +665,7 @@
 2a0c:16c0:505:19b::285a                 # ada.openbld.net
 2a0c:4ac1:29::2                         # dns.dnsguard.pub
 2a0c:4ac1:29::3                         # dns.dnsguard.pub
+2a0c:5700:3133:650:ba68:95ff:fe53:3d16  # dns.anon.no
 2a0c:59c0:19::3                         # nl-ams.doh.sb, ru-mow.doh.sb
 2a0c:8901::53                           # dns.dnshome.de
 2a0c:8902::53                           # dns.dnshome.de
