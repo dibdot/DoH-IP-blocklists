@@ -50,7 +50,7 @@
 2001:4ba0:cafe:3d2::1                   # ns2.opennameserver.org
 2001:4ba0:ffed:76::53                   # dnscrypt:cs-dus, public.deepdns.net
 2001:550:2:dc::5e:2                     # doh1.b-cdn.net
-2001:558:fd00:ca::5                     # doh.xfinity.com, doh2.gslb2.xfinity.com
+2001:558:fd00:ca::a                     # doh.xfinity.com, doh2.gslb2.xfinity.com
 2001:620:0:ff::2                        # dns.switch.ch
 2001:620:0:ff::3                        # dns.switch.ch
 2001:678:6d4:5023::53                   # dnscrypt:cs-md, public.deepdns.net
@@ -117,8 +117,8 @@
 2001:df4:1840:9f::a                     # dnscrypt:dnscry.pt-johor, jhb01.dnscry.pt
 2001:df4:adc1:31::a                     # dns.hakim.one
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
-2003:180:2:8100:0:4:0:53                # dns.telekom.de
 2003:180:2::4:0:53                      # dns.telekom.de
+2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:a:36f:4f00::1                      # dns.faked.org
 2400:3200::1                            # dns.alidns.com
@@ -395,7 +395,7 @@
 2606:6080:2001:10c5::a                  # pidoh.mapledns.net
 2606:65c0:10:20e:1621:d963:131c:bd4c    # dnscrypt:dnscry.pt-lasvegas, las01.dnscry.pt
 2606:65c0:40:4:5f3:54c4:8d10:9b98       # dnscrypt:dnscry.pt-detroit, dtw01.dnscry.pt
-2606:6680:27:1::2fa1:9182               # chromium.dns.nextdns.io, dns.nextdns.io, firefox.dns.nextdns.io
+2606:6680:27:1::2fa1:9182               # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io
 2606:6680:45:1::f78c:9b0                # dnscrypt:dnscry.pt-montreal, ymq01.dnscry.pt
 2606:6680:6:1::852a:cba4                # dns.nextdns.io
 2606:9880:2100:a006:3::53               # dnscrypt:cs-tx, public.deepdns.net
@@ -577,7 +577,6 @@
 2a01:4f9:2b:1305::2                     # dns.froth.zone
 2a01:4f9:3100:3b2b:0:a:0:21             # dns.envs.net
 2a01:4f9:c010:9863::1                   # resolver-eu.haringstad.com
-2a01:4f9:c010:d7f4::1                   # dns.anon.no
 2a01:4f9:c010:e00e::2                   # dns.vaioswolke.xyz
 2a01:4f9:c011:aa31::1                   # kids.ns.nwps.fi
 2a01:4f9:c011:b84e::1                   # dnscrypt:dnscry.pt-tuusula, tuu01.dnscry.pt
@@ -651,6 +650,7 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # dnscrypt:dnscry.pt-sandefjord, trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt, dnscrypt:dnscry.pt-amsterdam
+2a03:94e3:2317::                        # dns.anon.no
 2a03:c7c0:52:2641:180::13               # dnscrypt:dnscry.pt-madrid, mad01.dnscry.pt
 2a03:cfc0:8000:26::c303:dda2            # dnscrypt:dnscry.pt-warsaw, waw01.dnscry.pt, waw02.dnscry.pt
 2a03:d780:0:196::3e84:56af              # dnscrypt:dnscry.pt-hudiksvall, huv01.dnscry.pt
@@ -751,7 +751,7 @@
 2a0d:f900:2:50::20                      # dns.as212683.net
 2a0d:f900:2:50::21                      # dns.as212683.net
 2a0e:6901:201:6:5054:ff:fe21:a3b5       # dns.nextdns.io
-2a0e:6901:301:a:5054:ff:fe14:4256       # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io
+2a0e:6901:301:a:5054:ff:fe14:4256       # chromium.dns.nextdns.io, dns.nextdns.io, firefox.dns.nextdns.io
 2a0e:6901:410:25:5054:ff:fe1c:7c81      # dns.nextdns.io
 2a0e:6901:504:988:26a3:f0ff:fe4a:a9c7   # dns.nextdns.io
 2a0e:6902:2002:12b:5054:ff:fed7:6b78    # dns.nextdns.io
