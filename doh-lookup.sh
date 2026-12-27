@@ -18,6 +18,17 @@ cache_domains="doh.dns.apple.com doh.dns.apple.com.v.aaplimg.com dns.nextdns.io 
 noip_domains="mask-api.icloud.com mask-h2.icloud.com mask.icloud.com"
 ecs_domains="alidns.com aaplimg.com apple.com nextdns.io openbld.net"
 ecs_views="8.8.8.8,73.0.0.0/24 8.8.8.8,79.192.0.0/24 8.8.8.8,95.24.0.0/24 8.8.8.8,49.36.0.0/24 8.8.8.8,123.112.0.0/24 8.8.8.8,126.0.0.0/24 8.8.8.8,1.120.0.0/24"
+static_ips="
+dnsforge.de,176.9.1.117,176.9.93.198,2a01:4f8:141:316d::117,2a01:4f8:151:34aa::198
+doh.ffmuc.net,5.1.66.255,2001:678:e68:f000::
+pidoh.mapledns.net,109.94.171.235,188.245.192.196,2a01:4f8:c17:ce2d::1,2a03:d9c2:100:12cd::a
+dns.moklav.co.jp,144.79.161.89,2402:4160:100::54
+doh.safesurfer.io,2600:1901:0:5a82::
+dns.safesurfer.co.nz,2603:1030:7:7::3b
+freedns.controld.com,76.76.2.0,76.76.10.0,2606:1a40::,2606:1a40::1,2606:1a40::2,2606:1a40::3,2606:1a40::4,2606:1a40::5
+freedns.controld.com,2606:1a40:1::,2606:1a40:1::1,2606:1a40:1::2,2606:1a40:1::3,2606:1a40:1::4,2606:1a40:1::5
+security-filter-dns.cleanbrowsing.org,185.228.169.9
+"
 doh_query="/dns-query?dns=AAABAAABAAAAAAAAB2V4YW1wbGUDY29tAAABAAE"
 dig_tool="$(command -v dig)"
 awk_tool="$(command -v awk)"
@@ -218,6 +229,22 @@ if [ "${dom_cnt}" -lt "$((doh_cnt / 2))" ]; then
 	printf "%s\n" "ERR: too many failed domains in post-processing check"
 	exit 1
 fi
+
+# add static resolver IPs which are not (or no longer) published via DNS, active domains only
+#
+printf "%s" "${static_ips}" | "${awk_tool}" -F, '
+FILENAME == ARGV[1] {
+	ok[$1]
+	next
+}
+$1 in ok {
+	for (i=2; i<=NF; i++)
+		if ($i ~ /:/)
+			printf "%-40s# %s\n", $i, $1 >>"./ipv6.tmp"
+		else
+			printf "%-20s# %s\n", $i, $1 >>"./ipv4.tmp"
+}
+' "./domains.tmp" -
 
 # final sort/merge step (IPv4 + IPv6 with domain aggregation)
 # IPv4
