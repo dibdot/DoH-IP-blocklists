@@ -8,9 +8,10 @@
 2001:19f0:5c00:1819:ae1f:6bff:fef5:ff3a # dns.nextdns.io
 2001:19f0:6001:3f43:3eec:efff:feb9:8704 # dns.nextdns.io
 2001:19f0:6401:b0b:5400:5ff:feb5:b25d   # dns.nextdns.io
+2001:19f0:6c01:2f4b:5400:3ff:fed9:e6d6  # dns.smartguard.io
 2001:19f0:7001:5e19:5400:2ff:fec8:7b5a  # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2001:19f0:7002:cf2:5400:4ff:fe4a:f0f0   # dns.fullaccesstointernet.jp.eu.org
-2001:19f0:8001:1e9d:5400:2ff:fec8:70cf  # chromium.dns.nextdns.io, dns.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2001:19f0:8001:1e9d:5400:2ff:fec8:70cf  # dns.nextdns.io
 2001:19f0:9002:42c:ec4:7aff:fe8f:6714   # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2001:19f0:9002:de4:5400:4ff:fe08:7de3   # pluton.plan9-dns.com
 2001:19f0:ac01:170:5400:2ff:fec8:72c8   # dns.nextdns.io
@@ -23,6 +24,7 @@
 2001:1a88:10:ffff::2                    # doh.quickline.ch, dot.quickline.ch
 2001:1af8:4300:a011:2::1                # timmes.nl
 2001:1af8:4700:a118:8976::1             # dns.ginovs.nl
+2001:1b40:5000:a2::53                   # public.deepdns.net
 2001:2c0:100:409:14:cafe:d9:1           # dns.ekinao.com
 2001:300::5                             # public.dns.iij.jp
 2001:300::6                             # public.dns.iij.jp
@@ -62,8 +64,10 @@
 2001:4b98:dc2:41:216:3eff:fece:3e55     # dns.hostux.net
 2001:4ba0:cafe:3d2::1                   # ns2.opennameserver.org
 2001:4ba0:cafe:745::19                  # dns.expert
+2001:4ba0:ffed:76::53                   # public.deepdns.net
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
+2001:550:2:6f::f3:2                     # doh1.b-cdn.net, doh2.b-cdn.net
 2001:558:fd00:ca::a                     # doh.xfinity.com, doh2.gslb2.xfinity.com
 2001:558:fe21:6b:96:113:151:145         # dot.xfinity.com
 2001:578:3f::30                         # doh.cox.net, dot.cox.net
@@ -72,10 +76,12 @@
 2001:620:0:ff::5c                       # switch.ch
 2001:638:602:1181:dcad:beff:feef:14     # doh.ibr.cs.tu-bs.de
 2001:638:708:20::20                     # ines.zfn.uni-bremen.de
+2001:678:6d4:5023::53                   # public.deepdns.net
 2001:678:6d4:5080::3dea:109             # kiv01.dnscry.pt
 2001:678:84::                           # doh.lv, doh.nic.lv
 2001:678:8::3                           # doh.dns4all.eu
 2001:678:8::64                          # doh64.dns4all.eu
+2001:678:e68:f000::                     # doh.ffmuc.net
 2001:678:ed0:f000::                     # doh.ffmuc.net, dot.ffmuc.net
 2001:67c:1400:800:53::1                 # dns1.in-berlin.de
 2001:67c:1400:800:53::2                 # dns2.in-berlin.de
@@ -105,6 +111,18 @@
 2001:a18:1::29                          # dnspub.restena.lu
 2001:a60::53:1                          # dns.mnet-online.de
 2001:a60::53:2                          # dns.mnet-online.de
+2001:ac8:24:a1::53                      # public.deepdns.net
+2001:ac8:26:61::53                      # public.deepdns.net
+2001:ac8:27:103::53                     # public.deepdns.net
+2001:ac8:29:a1::53                      # public.deepdns.net
+2001:ac8:33:77::53                      # public.deepdns.net
+2001:ac8:35:17::53                      # public.deepdns.net
+2001:ac8:36:61::53                      # public.deepdns.net
+2001:ac8:38:94::53                      # public.deepdns.net
+2001:ac8:40:df::53                      # public.deepdns.net
+2001:ac8:7d:47::53                      # public.deepdns.net
+2001:ac8:84:4d::53                      # public.deepdns.net
+2001:ac8:8b:61::53                      # public.deepdns.net
 2001:b000:168::1                        # dns.hinet.net
 2001:b000:168::2                        # dns.hinet.net
 2001:b011:d000:16be:211:32ff:fe79:26cd  # ihctw.synology.me
@@ -113,6 +131,7 @@
 2001:bc8:1d90:1e1f:dc00:ff:fe2a:d4a3    # ledns.eu
 2001:bc8:255e:100::1                    # dns.novg.net
 2001:bc8:255e:200::1                    # dns.novg.net
+2001:bc8:32d7:200c::53                  # public.deepdns.net
 2001:bc8:710:1efa:dc00:ff:fe34:a339     # fr-dns1.bancuh.com
 2001:de2::                              # dns.nic.in
 2001:de2::1                             # dns.nic.in
@@ -128,16 +147,14 @@
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:26e8::10                  # dns.surobe.com
-2003:180:2:8100:0:4:0:53                # dns.telekom.de
-2003:180:2::4:0:53                      # dns.telekom.de
+2003:180:2:1000:0:4:0:53                # dns.telekom.de
+2003:180:2:4000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2003:a:36f:4f00::1                      # dns.faked.org
 2400:3200::1                            # dns.alidns.com
 2400:3200:baba::1                       # dns.alidns.com
 2400:4052:3a00:d900:be24:11ff:fe2b:c18b # dns.soldier.terumi.club
-2400:52e0:1a05::1120:1                  # doh2.b-cdn.net
-2400:52e0:1a05::1431:1                  # doh1.b-cdn.net
 2400:6180:0:d0::5f73:4001               # doh.tiar.app, dot.tiar.app
 2400:6180:0:d0::f7:1001                 # sg-dns1.bancuh.com
 2400:6180:100:d0::4e0:6001              # do.shimul.me
@@ -160,6 +177,7 @@
 2402:1f00:8000:800::794                 # adblock.krctech.dev
 2402:1f00:8001:d34::1                   # dns.doh.best
 2402:4160:100::53                       # dns.moklav.co.jp
+2402:4160:100::54                       # dns.moklav.co.jp
 2402:4e00:c050:2800:e4e:cf0e:740c:1     # dns.beardic.cn
 2402:6b00:de66:1a00:4089:3d85:18f6:78ee # dns.yuu-g.net
 2402:7340:5000:6200::a                  # syd02.dnscry.pt
@@ -232,6 +250,7 @@
 240d:c010:75:1::19a                     # doh.totoro.pub
 2600:1702:74fc:809f::157                # dns.sarak.as, dns.sarakas.net
 2600:1702:74fc:809f::158                # dns.sarak.as, dns.sarakas.net
+2600:1901:0:5a82::                      # doh.safesurfer.io
 2600:1901:0:618c::                      # dns.guard.io
 2600:1901:0:c197::                      # use-application-dns.net
 2600:1f18:4ae:c605:dd5d:b838:5816:d7fb  # dns.scapetical.com
@@ -275,14 +294,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:20be:200:f:5c7a:55c0:93a1     # eth.link
-2600:9000:20be:2600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:20be:4e00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:20be:5400:f:5c7a:55c0:93a1    # eth.link
-2600:9000:20be:7800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:20be:9c00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:20be:c800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:20be:d200:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:3a00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:6000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:8200:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:9400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:9800:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:9a00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:b400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:c00:f:5c7a:55c0:93a1     # eth.link
 2602:2b7:d01:c295::b:18                 # mci01.dnscry.pt
 2602:f3ff:83::64                        # dns64.dns.yunzheng.space
 2602:f3ff:83::83                        # dns.yunzheng.space
@@ -312,8 +331,10 @@
 2602:fed2:fe0:283::1                    # yyc01.dnscry.pt
 2602:ff75:7:b79::b4b4                   # lax02.dnscry.pt
 2602:ffbb:100:4::2                      # doh.dns.sb, us-chi.doh.sb
+2603:1030:7:7::3b                       # dns.safesurfer.co.nz
 2603:1040:a03:3::90                     # doh.technochat.in
 2603:c020:4000:3d34:6160:20db:353b:24d3 # o.rsaikat.com
+2603:c020:4002:be00:780d:ac99:b43f:299a # dns.stevenz.net, doh.sz-dns.com
 2603:c020:4023:6701:0:bd8:1e0b:6001     # dns.listo.click
 2603:c020:5:3566:beef:beef:beef:beef    # dns.ofdoom.net
 2603:c020:800b:ac01:848b:d155:8652:cd03 # dns.almir1904.eu
@@ -337,12 +358,14 @@
 2603:c024:8005:35ad:1440:2400:1430:1440 # dns.d94.xyz
 2603:c024:9:35af:19c7:3532:ac18:f4b9    # dns.moonssif.com
 2603:c024:c012:57ac:ee9d:55c3:e00e:a82d # hitian.me
+2603:c025:9f02:5600::51                 # doh.opzmdns.pp.ua
 2603:c026:8004:3d00::53                 # dns.technostriker.com
 2604:180:f3::132                        # dns.sev.monster
 2604:2dc0:101:200::217f                 # dns.freyja.pw
 2604:2dc0:101:200::28d4                 # dns.dns-53.us
 2604:2dc0:101:200::438a                 # dns.dns-53.com
 2604:5e40:102:15::87                    # adguard1.leadmon.net
+2604:9a00:2010:a0bb:6::53               # public.deepdns.net
 2604:a840::99                           # us-sjc.doh.sb
 2604:a880:1:20::16f:f001                # kiri.nonexiste.net
 2604:a880:400:d0::1919:a001             # dns.vinnyp.xyz
@@ -355,11 +378,25 @@
 2605:380:58:554::1                      # dns.nextdns.io
 2605:3a40:3::17e                        # us-nyc.doh.sb
 2605:3b80:cad:ec89::1                   # dns.nextdns.io
+2605:6c80:5:d::53                       # public.deepdns.net
+2605:6f01:2000:12c::232                 # dns.stevenz.net, doh.sz-dns.com
 2605:7980:0:6412::1                     # dns.nextdns.io
 2605:80:8:8::                           # ag.ff0x.ca
 2605:fa80:1:17::a                       # ind01.dnscry.pt
+2606:1a40:1::                           # freedns.controld.com
+2606:1a40:1::1                          # freedns.controld.com
+2606:1a40:1::2                          # freedns.controld.com
+2606:1a40:1::3                          # freedns.controld.com
+2606:1a40:1::4                          # freedns.controld.com
+2606:1a40:1::5                          # freedns.controld.com
+2606:1a40::                             # freedns.controld.com
+2606:1a40::1                            # freedns.controld.com
 2606:1a40::11                           # family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com
+2606:1a40::2                            # freedns.controld.com
 2606:1a40::22                           # dns.controld.com
+2606:1a40::3                            # freedns.controld.com
+2606:1a40::4                            # freedns.controld.com
+2606:1a40::5                            # freedns.controld.com
 2606:2040:140:131::2                    # ada.openbld.net
 2606:2040:1800:bb::2                    # ada.openbld.net
 2606:2040:2800:101::2                   # ada.openbld.net
@@ -605,13 +642,13 @@
 2606:6680:45:1::e859:6f4e               # yul01.dnscry.pt
 2606:6680:45:1::f78c:9b0                # ymq01.dnscry.pt
 2606:6680:6:1::852a:cba4                # dns.nextdns.io
+2606:9880:2100:a006:3::53               # public.deepdns.net
 2606:a8c0:8::119                        # geg01.dnscry.pt
 2606:fc40:4002:d::a                     # tyo03.dnscry.pt
 2606:fc40:4003:f::a                     # sin03.dnscry.pt
 2607:5300:205:200::4b24                 # dns.asysec.com
 2607:5300:60:8449:31:ffff:ffff:ffff     # mailer.amlegion.org
 2607:9000:700:1030::a                   # phx01.dnscry.pt
-2607:9d00:2000:38::1a6c                 # dns.stevenz.net, doh.sz-dns.com
 2607:a680:4:f003::ec32                  # jax01.dnscry.pt
 2607:a680:6:f016::3a25                  # den01.dnscry.pt
 2607:a680:9:f005::86e7                  # sea01.dnscry.pt
@@ -620,6 +657,7 @@
 2607:f1c0:f00d:2800::1                  # dns.keviland.com
 2607:f2d8:401b:1045::a                  # ogd01.dnscry.pt
 2607:f2d8:8416:1134::a                  # pidoh.mapledns.net
+2607:f5b2:1:a00b:b::53                  # public.deepdns.net
 2607:fdc0:5:9::24e                      # dns.nextdns.io
 2620:0:ccc::2                           # resolver1.ipv6-sandbox.opendns.com, sandbox.opendns.com
 2620:0:ccd::2                           # resolver2.ipv6-sandbox.opendns.com, sandbox.opendns.com
@@ -727,10 +765,12 @@
 2a00:11c0:20:429::5                     # dns.nextdns.io
 2a00:11c0:21::53                        # dns.nextdns.io
 2a00:11c0:2c:4::3                       # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
-2a00:11c0:39:353::3                     # dns.nextdns.io
+2a00:11c0:39:353::3                     # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2a00:1768:6001:8::53                    # public.deepdns.net
 2a00:5980:94::71                        # dns.circl.lu
 2a00:6a00:ad1:806::83                   # dns.cert.ee
 2a00:6a00:ad1:806::86                   # dns.cert.ee
+2a00:7142:1:1::53                       # public.deepdns.net
 2a00:c98:2030:a005:feed:df:c0ff:eeee    # cryptostorm.is
 2a00:c98:2050:a04d:1::400               # dns.dynx.pro
 2a00:c98:2200:af06:5::1                 # dns.smartguard.io
@@ -767,9 +807,10 @@
 2a01:4f8:10a:11ef::2                    # pihole1.hoerli.net
 2a01:4f8:10a:269e::2                    # dns.luma-medien.com
 2a01:4f8:13b:3407::face                 # dns.digitalsize.net
-2a01:4f8:141:1063:1::3                  # doh.niyawe.de
+2a01:4f8:141:316d::117                  # dnsforge.de
 2a01:4f8:141:501d::333                  # de.dns.privex.io
 2a01:4f8:141:edd:1::101                 # dns01.flm9.net
+2a01:4f8:151:34aa::198                  # dnsforge.de
 2a01:4f8:171:1f15::1                    # dns.coderoria.com
 2a01:4f8:173:fc02:1::a4ae               # doh.wewitro.net
 2a01:4f8:1c0c:70d1::1                   # dns.caspervk.net
@@ -790,7 +831,6 @@
 2a01:4f8:2200:44a1::baad:c0d            # dns.vault81.de
 2a01:4f8:2200:44a1::baad:c0de           # dns.ourvau.lt, dns.redvau.lt
 2a01:4f8:241:4d06::2                    # dns.ihaveacloud.com
-2a01:4f8:a0:6396:1::3                   # doh.niyawe.de
 2a01:4f8:c010:21c1::1                   # hole.elbschloss.xyz
 2a01:4f8:c010:8c35::175                 # dnsforge.de
 2a01:4f8:c010:a181::1                   # doh.luigi.nexific.it
@@ -812,6 +852,7 @@
 2a01:4f8:c17:4fbc::2                    # clean.dnsforge.de
 2a01:4f8:c17:739a::2                    # fdns2.dismail.de
 2a01:4f8:c17:7aa5::249                  # blank.dnsforge.de
+2a01:4f8:c17:ce2d::1                    # pidoh.mapledns.net
 2a01:4f8:c17:de8b::1                    # dns.deadsec.net
 2a01:4f8:c17:ec67::1                    # dot-de.blahdns.com
 2a01:4f8:c17:f85c::1                    # dns.nick-slowinski.de
@@ -827,7 +868,6 @@
 2a01:4f9:c012:f3c4::1                   # truta.org
 2a01:4f9:c013:dc4e::1                   # juuri.hagezi.org
 2a01:4ff:f0:ac5::1                      # dns.nextdns.io
-2a01:4ff:f0:ca92::1                     # dns.smartguard.io
 2a01:678:3:8::2                         # resolver2.absolight.net
 2a01:678:3:9::2                         # resolver1.absolight.net
 2a01:678:3:a::2                         # resolver3.absolight.net
@@ -873,9 +913,11 @@
 2a02:24d8:71:f194::9                    # adguard.bonis.de
 2a02:24d8:71:f213::86:9                 # adguard.bonis.de
 2a02:29b8:8001:4::a                     # zrh01.dnscry.pt
+2a02:29b8:dc01:2220::53                 # public.deepdns.net
 2a02:4780:14:5ad4::1                    # dns.redhosting.com.ar
-2a02:4780:4e:ea0c:1a28:4019:b486:d4b9   # blockerads.multimediaconcept.fr
-2a02:4780:50:e9a7:a536:9a22:86d6:42a3   # blockerads.multimediaconcept.fr
+2a02:4780:4a:6313:57a6:4627:bd2:e87     # blockerads.multimediaconcept.fr
+2a02:4780:4b:59f1:306:26ec:1b86:a57b    # blockerads.multimediaconcept.fr
+2a02:5740:24:45::53                     # public.deepdns.net
 2a02:6b8:0:1::feed:a11                  # family.dot.dns.yandex.net, secondary.family.dns.yandex.ru
 2a02:6b8:0:1::feed:bad                  # safe.dot.dns.yandex.net, secondary.safe.dns.yandex.ru
 2a02:6b8:0:1::feed:ff                   # common.dot.dns.yandex.net, secondary.dns.yandex.ru
@@ -921,16 +963,19 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt
+2a03:94e3:2317::                        # dns.anon.no
 2a03:b0c0:1:d0::ebe:d001                # doh.dnscrypt.uk
 2a03:b0c0:3:d0::2b46:d001               # c.cicitt.ch
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
 2a03:cfc0:8000:26::c303:dda2            # waw01.dnscry.pt, waw02.dnscry.pt
 2a03:d780:0:196::3e84:56af              # huv01.dnscry.pt
+2a03:d9c2:100:12cd::a                   # pidoh.mapledns.net
 2a03:e340:3:3::1                        # mow01.dnscry.pt
 2a04:52c0:101:75::75                    # doh.nl.ahadns.net, dot.nl.ahadns.net
 2a04:6f00:3::2                          # ee-tll.doh.sb
 2a04:6f00:4::17a                        # tll01.dnscry.pt
 2a04:92c7:2:321::bec2                   # resolver.rferee.dev
+2a04:9dc0:0:162::53                     # public.deepdns.net
 2a04:bdc7:100:70::70                    # doh.la.ahadns.net, dot.la.ahadns.net
 2a04:c44:e00:e02d:42d:7aff:fe00:274     # eu.tri-dns.net
 2a04:c44:e00:f81f:400:84ff:fe00:1cee    # dns.momou.ch
@@ -1011,7 +1056,6 @@
 2a0c:16c0:505:19b::285a                 # ada.openbld.net
 2a0c:4ac1:29::2                         # dns.dnsguard.pub
 2a0c:4ac1:29::3                         # dns.dnsguard.pub
-2a0c:5700:3133:650:ba68:95ff:fe53:3d16  # dns.anon.no
 2a0c:59c0:19::3                         # nl-ams.doh.sb, ru-mow.doh.sb
 2a0c:82c0::1                            # doh.suche.org
 2a0c:8901::53                           # dns.dnshome.de
@@ -1027,6 +1071,17 @@
 2a0c:9f00:2:d928:6f0a:b4e2::            # tsr01.dnscry.pt
 2a0c:e300::1337                         # dns.aquilenet.fr
 2a0d:1a43:c010:135::                    # us1.dns.lavate.ch
+2a0d:5600:13:71::53                     # public.deepdns.net
+2a0d:5600:142:11::53                    # public.deepdns.net
+2a0d:5600:144:1::53                     # public.deepdns.net
+2a0d:5600:145:5::53                     # public.deepdns.net
+2a0d:5600:19:5::53                      # public.deepdns.net
+2a0d:5600:1d:9::53                      # public.deepdns.net
+2a0d:5600:1f:7::53                      # public.deepdns.net
+2a0d:5600:24:54::53                     # public.deepdns.net
+2a0d:5600:3:19::53                      # public.deepdns.net
+2a0d:5600:4f:5::53                      # public.deepdns.net
+2a0d:5600:6:123::53                     # public.deepdns.net
 2a0d:5642:201:108:5054:ff:fe3c:907      # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0d:8144:0:f6:2915:af:0:18             # omr01.dnscry.pt
 2a0d:9ec2:0:f03d::c49e                  # buh01.dnscry.pt
@@ -1036,11 +1091,11 @@
 2a0d:f302:110:6517::1                   # vie01.dnscry.pt
 2a0d:f900:2:50::20                      # dns.as212683.net
 2a0d:f900:2:50::21                      # dns.as212683.net
-2a0e:6901:201:6:5054:ff:fe21:a3b5       # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2a0e:6901:201:6:5054:ff:fe21:a3b5       # dns.nextdns.io
 2a0e:6901:301:a:5054:ff:fe14:4256       # dns.nextdns.io
 2a0e:6901:410:25:5054:ff:fe1c:7c81      # dns.nextdns.io
 2a0e:6901:504:988:26a3:f0ff:fe4a:a9c7   # dns.nextdns.io
-2a0e:6902:2002:12b:5054:ff:fed7:6b78    # dns.nextdns.io
+2a0e:6902:2002:12b:5054:ff:fed7:6b78    # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0e:6a80:3:669::                       # fra01.dnscry.pt
 2a0e:97c0:38f::2                        # dns.home.daniil.it
 2a0e:97c0:3e3:bf2::1                    # resolver.rferee.dev
