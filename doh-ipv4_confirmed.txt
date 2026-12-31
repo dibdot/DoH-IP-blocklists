@@ -35,7 +35,8 @@
 5.135.96.36         # secure.hafnova.com
 5.147.113.222       # hebe.freedynamicdns.org
 5.152.130.27        # dns.pesaventofilippo.com
-5.161.43.197        # chromium.dns.nextdns.io, dns.nextdns.io, firefox.dns.nextdns.io
+5.161.43.197        # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io
+5.161.191.104       # dns.smartguard.io
 5.161.222.206       # adguard-us1.cloudmini.net
 5.175.180.171       # dnscrypt:dnscry.pt-dusseldorf, dus01.dnscry.pt
 5.182.115.74        # dns.as212683.net
@@ -215,6 +216,7 @@
 36.50.50.50         # dns.nic.in
 36.133.139.25       # doh.18bit.cn
 36.138.230.22       # doh.18bit.cn
+37.19.207.38        # doh1.b-cdn.net
 37.27.180.227       # dns.int0x80.xyz
 37.59.122.154       # dns.spirio.fr
 37.114.40.144       # resolve02.srv-pro.de
@@ -333,6 +335,7 @@
 45.249.91.150       # dnscrypt:dnscry.pt-johor, jhb01.dnscry.pt
 45.252.250.229      # ads.hunga1k47.win
 46.4.94.249         # dns.3wv.de
+46.4.112.109        # doh.niyawe.de
 46.32.228.209       # dns.walshnet.co.uk
 46.35.39.240        # ginnungagap.rabenhain.net
 46.36.36.172        # dns.rhscz.eu
@@ -473,8 +476,7 @@
 65.21.240.125       # adguard.amscenter.net
 65.21.252.201       # dnscrypt:dnscry.pt-tuusula, tuu01.dnscry.pt
 65.109.235.35       # dns.dhemant.observer
-66.33.60.130        # arashi.net.eu.org
-66.33.60.193        # arashi.net.eu.org
+66.33.60.67         # arashi.net.eu.org
 66.55.159.186       # dnswebvsn.com
 66.175.223.143      # dns.stirringphoto.com
 66.175.234.76       # adguard.acrobyte.org
@@ -498,6 +500,7 @@
 76.76.2.11          # family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com
 76.76.2.22          # dns.controld.com
 76.76.10.0          # freedns.controld.com
+76.76.21.22         # arashi.net.eu.org
 77.68.50.239        # dns.connect.fail
 77.88.8.1           # common.dot.dns.yandex.net
 77.88.8.2           # safe.dot.dns.yandex.net
@@ -576,9 +579,7 @@
 83.147.241.232      # triton.musor-tko.ru
 83.172.150.78       # dns.myhomezoo.com
 83.212.102.207      # addns.jpr.space
-84.104.237.102      # dns.melvin2204.nl
 84.186.220.112      # dns.homenet.saschagaspar.net
-84.191.57.76        # dns.reitmeier.me
 85.11.124.186       # moto.adg.siudzinski.net, sams.adg.siudzinski.net
 85.28.47.94         # antrekot.name
 85.189.66.219       # tlzovo.com
@@ -598,6 +599,7 @@
 86.54.11.211        # child-noads.joindns4.eu
 86.54.11.212        # child.joindns4.eu
 86.54.11.213        # noads.joindns4.eu
+86.89.192.45        # dns.melvin2204.nl
 86.106.74.219       # dnscrypt:cs-hungary, public.deepdns.net
 87.82.225.20        # dns.as212683.net
 87.82.225.21        # dns.as212683.net
@@ -640,7 +642,6 @@
 90.89.66.22         # adguard-acros.duckdns.org
 91.98.80.88         # srv01.dns64.de
 91.98.82.96         # doh.technochat.in
-91.98.86.5          # dns.sktr.com.tr
 91.99.107.178       # dns.office.jabs-cloudarchitekt.de
 91.99.154.175       # dnsforge.de
 91.99.249.235       # dns.abdullahabas.de, dns.abdullahabas.online
@@ -648,6 +649,7 @@
 91.107.143.201      # dns.wns.watch
 91.107.198.189      # dns.arkbotech.com
 91.107.211.140      # doh-rs.whalebone.io
+91.107.215.231      # dns.deldown.de
 91.107.223.231      # dns.busold.ws
 91.108.80.159       # dnscrypt:dnscry.pt-molln, moe01.dnscry.pt
 91.198.156.20       # doh.lv, doh.nic.lv
@@ -681,6 +683,7 @@
 93.123.84.165       # noadsdomain.space
 93.183.106.222      # dnscrypt:dnscry.pt-moscow, mow01.dnscry.pt
 93.190.126.69       # doh.immerda.ch
+93.231.23.202       # dns.reitmeier.me
 94.16.111.86        # dns.immanuelschaffer.de
 94.16.117.107       # ns2.4netguides.org
 94.16.119.216       # dns.pleymor.com
@@ -711,7 +714,6 @@
 95.131.202.105      # bts01.dnscry.pt, dnscrypt:dnscry.pt-bratislava
 95.143.196.16       # dnscrypt:dnscry.pt-hudiksvall, huv01.dnscry.pt
 95.179.152.253      # dns.joey01245.nl
-95.179.161.138      # dns.smartguard.io
 95.211.63.68        # ada.openbld.net
 95.215.19.53        # dns.njal.la
 95.216.37.167       # adguard.where.tf
@@ -990,7 +992,6 @@
 138.3.250.240       # dns.almir1904.eu
 138.197.163.78      # dns.sildom.me
 138.197.166.255     # doh-lb-ca-tor.dnsflex.com
-138.199.149.249     # blank.dnsforge.de
 138.199.217.184     # safe.eaccelera.com
 138.199.222.186     # dns.is0mino.com
 139.59.219.245      # sg-dns1.bancuh.com
@@ -1137,7 +1138,6 @@
 152.70.218.58       # dns.inforlogia.com
 152.70.244.17       # dns.jinwoo.dev
 152.114.195.61      # dns.dobre.pt
-152.233.50.2        # doh1.b-cdn.net
 153.76.231.58       # ada.openbld.net
 154.26.133.211      # dns.apachez.vip
 154.36.164.78       # sndkcuf.lekun.me
@@ -1535,7 +1535,7 @@
 198.180.150.12      # rgnet-iad.anycast.censurfridns.dk, rgnet-iad.anycast.uncensoreddns.org
 198.199.103.49      # kiri.nonexiste.net
 199.15.79.166       # ns.cd
-199.119.65.94       # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io
+199.119.65.94       # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io
 199.119.137.74      # dnscrypt:dnscry.pt-newyork, nyc01.dnscry.pt
 199.247.16.158      # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io
 200.25.22.68        # dns.nextdns.io
@@ -1599,6 +1599,7 @@
 213.202.211.221     # ns2.opennameserver.org
 213.226.127.98      # dns.lgprk.com
 213.227.173.235     # dns.nextdns.io
+213.239.221.173     # doh.niyawe.de
 213.254.182.13      # roycom.win
 216.40.85.182       # dns.yuzia.cc
 216.73.159.26       # dnscrypt:dnscry.pt-valdivia, zal01.dnscry.pt
@@ -1612,7 +1613,7 @@
 216.245.140.20      # dnscrypt:dnscry.pt-manchester, man01.dnscry.pt
 216.250.97.148      # dnscrypt:dnscry.pt-hongkong02, hkg02.dnscry.pt
 217.0.43.66         # dns.telekom.de
-217.0.43.114        # dns.telekom.de
+217.0.43.146        # dns.telekom.de
 217.69.4.29         # nsec.arnor.org
 217.91.179.72       # doh.kekew.info, doh.kekew.racing
 217.138.219.219     # dnscrypt:cs-milan, public.deepdns.net
@@ -1624,7 +1625,6 @@
 217.154.99.90       # cloud2.holzmannclouddns.de
 217.154.99.101      # dns.mateo.ovh
 217.154.173.29      # dnscache0.ns71.net
-217.154.241.151     # dns.deldown.de
 217.160.2.105       # dns.jeserga.es
 217.160.70.42       # ns1.opennameserver.org
 217.160.117.172     # dns.internal.espresso-tasse.de
