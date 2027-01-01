@@ -26,7 +26,7 @@
 5.2.72.7            # dns.skrep.eu
 5.11.11.5           # africadns1.liquidtelecom.net
 5.11.11.11          # africadns2.liquidtelecom.net
-5.15.78.54          # noads.imbuffering.com
+5.15.66.255         # noads.imbuffering.com
 5.79.70.195         # dns.ginovs.nl
 5.83.158.212        # dns.geohide.ru
 5.83.177.143        # pygos.space
@@ -219,6 +219,7 @@
 36.50.50.50         # dns.nic.in
 36.133.139.25       # doh.18bit.cn
 36.138.230.22       # doh.18bit.cn
+37.19.207.38        # doh1.b-cdn.net
 37.27.180.227       # dns.int0x80.xyz
 37.59.122.154       # dns.spirio.fr
 37.114.40.144       # resolve02.srv-pro.de
@@ -480,7 +481,6 @@
 65.21.240.125       # adguard.amscenter.net
 65.21.252.201       # dnscrypt:dnscry.pt-tuusula, tuu01.dnscry.pt
 65.109.235.35       # dns.dhemant.observer
-66.33.60.194        # arashi.net.eu.org
 66.55.159.186       # dnswebvsn.com
 66.175.223.143      # dns.stirringphoto.com
 66.175.234.76       # adguard.acrobyte.org
@@ -504,7 +504,8 @@
 76.76.2.11          # family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com
 76.76.2.22          # dns.controld.com
 76.76.10.0          # freedns.controld.com
-76.76.21.241        # arashi.net.eu.org
+76.76.21.22         # arashi.net.eu.org
+76.76.21.123        # arashi.net.eu.org
 77.68.50.239        # dns.connect.fail
 77.88.8.1           # common.dot.dns.yandex.net
 77.88.8.2           # safe.dot.dns.yandex.net
@@ -584,6 +585,7 @@
 83.172.150.78       # dns.myhomezoo.com
 83.212.102.207      # addns.jpr.space
 84.186.220.112      # dns.homenet.saschagaspar.net
+84.191.51.252       # dns.reitmeier.me
 85.11.124.186       # moto.adg.siudzinski.net, sams.adg.siudzinski.net
 85.28.47.94         # antrekot.name
 85.189.66.219       # tlzovo.com
@@ -687,7 +689,6 @@
 93.123.84.165       # noadsdomain.space
 93.183.106.222      # dnscrypt:dnscry.pt-moscow, mow01.dnscry.pt
 93.190.126.69       # doh.immerda.ch
-93.231.23.202       # dns.reitmeier.me
 94.16.111.86        # dns.immanuelschaffer.de
 94.16.117.107       # ns2.4netguides.org
 94.16.119.216       # dns.pleymor.com
@@ -727,7 +728,7 @@
 95.217.163.47       # adguard.tetnet.net
 96.9.228.27         # dnscrypt:dnscry.pt-hongkong, hkg01.dnscry.pt
 96.45.119.24        # hexxitcompany.com
-96.106.7.232        # doh.xfinity.com, doh2.gslb2.xfinity.com
+96.106.7.234        # doh.xfinity.com, doh2.gslb2.xfinity.com
 98.85.113.193       # dns.dailydebian.com
 99.79.182.170       # ca01.dns4me.net
 99.80.192.194       # doh.kidzonet.io
@@ -1020,6 +1021,7 @@
 140.238.65.73       # dns.porteii.com
 140.238.191.204     # dn5.talesam.org
 140.245.2.155       # adguard.diylab.in
+140.248.151.52      # dns.320888.xyz
 141.94.89.163       # 1a.ns.ozer.im
 141.94.89.164       # 1b.ns.ozer.im
 141.95.67.134       # zetland.rm-ni.uk
@@ -1073,7 +1075,6 @@
 146.70.82.3         # dnscrypt:cs-de, public.deepdns.net
 146.70.154.67       # dnscrypt:cs-nyc, public.deepdns.net
 146.70.240.203      # dnscrypt:cs-fl, public.deepdns.net
-146.75.31.52        # dns.320888.xyz
 146.112.41.2        # doh.opendns.com
 146.112.41.3        # doh.familyshield.opendns.com
 146.112.41.4        # dnscrypt:cisco-sandbox, doh.sandbox.opendns.com
@@ -1144,7 +1145,6 @@
 152.70.218.58       # dns.inforlogia.com
 152.70.244.17       # dns.jinwoo.dev
 152.114.195.61      # dns.dobre.pt
-152.233.50.1        # doh1.b-cdn.net
 153.76.231.58       # ada.openbld.net
 154.26.133.211      # dns.apachez.vip
 154.36.164.78       # sndkcuf.lekun.me
